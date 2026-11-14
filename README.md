@@ -2,6 +2,14 @@
 
 Full stack developer based in Montréal, focused on **PHP / Symfony**, **Python** and **TypeScript**. I build reliable, maintainable web applications and enjoy working on performance, clean architecture and developer tooling.
 
+**Portfolio:** [claserre9.com](https://claserre9.com/) · [Français](https://claserre9.com/) / [English](https://claserre9.com/en)
+
+### What I work on
+
+- Backend applications, REST APIs and content management with PHP/Symfony, Slim and Python/Django.
+- Responsive interfaces with TypeScript, React and Knockout.js.
+- Automated tests, performance improvements and reproducible deployments with Docker and GitHub Actions.
+
 ### Tech stack
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -19,6 +27,7 @@ Full stack developer based in Montréal, focused on **PHP / Symfony**, **Python*
 
 ### Featured projects
 
+- [**claserre9.com**](https://claserre9.com/) — My bilingual portfolio, built with Symfony 7.4 LTS, Twig and Stimulus, self-hosted with Docker, Caddy and Cloudflare
 - [**slim-doctrine-framework**](https://github.com/claserre9/slim-doctrine-framework) — Slim 4 + Doctrine ORM skeleton with DI, migrations, validation and Docker
 - [**vite-quiz-game**](https://github.com/claserre9/vite-quiz-game) — Adaptive math practice game for kids (TypeScript, Vite, Playwright)
 - [**wakatime-stats**](https://github.com/claserre9/wakatime-stats) — Keeps WakaTime coding stats up to date in README files via GitHub Actions
@@ -26,4 +35,4 @@ Full stack developer based in Montréal, focused on **PHP / Symfony**, **Python*
 
 ### Contact
 
-[claserre9.github.io](https://claserre9.github.io) · [LinkedIn](https://linkedin.com/in/cliffordlaserre) · [claserre9@gmail.com](mailto:claserre9@gmail.com)
+[Portfolio](https://claserre9.com/) · [LinkedIn](https://linkedin.com/in/cliffordlaserre) · [claserre9@gmail.com](mailto:claserre9@gmail.com)
