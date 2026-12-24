@@ -28,6 +28,7 @@ Full stack developer based in Montréal, focused on **PHP / Symfony**, **Python*
 ### Featured projects
 
 - [**claserre9.com**](https://claserre9.com/) — My bilingual portfolio, built with Symfony 7.4 LTS, Twig and Stimulus, self-hosted with Docker, Caddy and Cloudflare
+- [**django-shop**](https://github.com/claserre9/django-shop) — Online store with cart, Stripe Checkout (test mode), customer accounts and order emails, built with Django 6 and Docker · [Live demo](https://django-shop.claserre9.com)
 - [**slim-doctrine-framework**](https://github.com/claserre9/slim-doctrine-framework) — Slim 4 + Doctrine ORM skeleton with DI, migrations, validation and Docker
 - [**vite-quiz-game**](https://github.com/claserre9/vite-quiz-game) — Adaptive math practice game for kids (TypeScript, Vite, Playwright)
 - [**wakatime-stats**](https://github.com/claserre9/wakatime-stats) — Keeps WakaTime coding stats up to date in README files via GitHub Actions
